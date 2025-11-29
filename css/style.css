@@ -1,0 +1,32 @@
+body
+{
+    background-color: skyblue;
+}
+#outer
+{
+    width:400px;
+    height:500px;
+    background-color: rgb(2, 2, 57);
+    border:1px solid;
+    box-shadow: 5px 5px 20px rgb(2, 2, 110);
+    margin-top:100px;
+    border-radius: 20px;
+}
+.button input
+{
+    height:50px;
+    width:23%;
+    font-size: 30px;
+    border:none;
+    border-radius: 10px;
+       box-shadow: 5px 5px 10px rgb(4, 4, 250);
+       color:aliceblue;
+       background-color: rgb(21, 32, 96);
+
+}
+.button input:hover
+{
+    background-color: blue;
+    transition: 0.5s ease;
+    cursor:pointer;
+}

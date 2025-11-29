@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+
+<body>
+    <div id="outer" style=" margin:auto; ">
+        <!-- inbox start -->
+        <div>
+            <input type="text" id="Display" style="height: 150px; width:90%; margin-left:4%; margin-top: 10%; text-align: right; font-size:40px; border-radius: 20px; background-color: black; color:aliceblue" readonly/>
+        </div>
+        <!-- inbox end -->
+        <div  style="margin-top: 20px; margin-left:20px ;" class="button">
+        <input type="button"   onclick="clearDisplay()"value="C" />
+        <input type="button" onclick="appendvalue('%')" value="%" />
+        <input type="button"  onclick="appendvalue('*')" value="DE"/>
+        <input type="button"  onclick="appendvalue('/')"value="/"/>
+        </div>
+          
+         <div  style="margin-top: 3px; margin-left:20px ;" class="button">
+            <input type="button"  onclick="appendvalue('7')" value="7" />
+            <input type="button" onclick="appendvalue('8')" value="8" />
+            <input type="button" onclick="appendvalue('9')" value="9"/>
+            <input type="button" onclick="appendvalue('*')" value="x"/>
+            </div>
+             
+        <div  style="margin-top: 3px; margin-left:20px ;" class="button">
+            <input type="button" onclick="appendvalue('4')" value="4" />
+            <input type="button" onclick="appendvalue('5')" value="5" />
+            <input type="button" onclick="appendvalue('6')" value="6"/>
+            <input type="button" onclick="appendvalue('-')" value="-"/>
+            </div>
+             
+        <div  style="margin-top: 3px; margin-left:20px ;" class="button">
+            <input type="button" onclick="appendvalue('1')"value="1" />
+            <input type="button" onclick="appendvalue('2')"value="2"/>
+            <input type="button" onclick="appendvalue('3')"value="3"/>
+            <input type="button" onclick="appendvalue('+')"value="+"/>
+            </div>
+             
+        <div  style="margin-top: 3px; margin-left:20px ;" class=" button">
+            <input type="button" onclick="appendvalue('00')" value="00" />
+            <input type="button" onclick="appendvalue('0')" value="0" />
+            <input type="button" onclick="appendvalue('.')" value="."/>
+            <input type="button"onclick="calculateResult()" value="="/>
+            </div>
+    </div>
+    <script src="js/js.js"></script>
+</body>
+
+</html>
